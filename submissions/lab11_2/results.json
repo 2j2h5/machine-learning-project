@@ -1,0 +1,43 @@
+{
+  "lab": "lab11_2",
+  "student_id": "20201068",
+  "name": "\uc774\uc9c0\ud638",
+  "seed": 42,
+  "metrics": {
+    "n_shards": 240,
+    "total_rows": 4067454,
+    "n_stages": 5,
+    "release_ok": 1,
+    "release_stages_run": 5,
+    "downstream_failed_stage": "verify_artifact",
+    "downstream_stages_run": 3,
+    "downstream_stages_skipped": 2,
+    "downstream_job_ran": 0,
+    "payload_sha256": "1d4d6af70d1ad47b14257188cb66a0f06b5103ff32df0d84a3311cfbe24ac110",
+    "manifest_sha256": "ac699a21df5b1b942e4147e68bf8b6cd3a953b4bb037130b231a08ef83453b69",
+    "artifact_bytes": 15592,
+    "tamper_detected": 1,
+    "tamper_problems": 1,
+    "env_drift_problems": 1,
+    "n_outputs": 240,
+    "combined_digest": "3cf1fbbb7b3212c70e4908496d9bcd4142fa234d53a710f1d6d024dcf1f8d56c",
+    "digests_match": 1,
+    "idempotent": 1,
+    "probe_shard_ids": [
+      6,
+      28,
+      70,
+      163,
+      189
+    ],
+    "seconds_1": 2.291786,
+    "seconds_2": 1.68221,
+    "seconds_4": 1.016673,
+    "speedup_2": 1.3624,
+    "speedup_4": 2.2542,
+    "efficiency_2": 0.6812,
+    "efficiency_4": 0.5635,
+    "best_n_workers": 4
+  },
+  "runtime_seconds": 6.68
+}

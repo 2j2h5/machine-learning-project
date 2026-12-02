@@ -17,6 +17,8 @@
 | [`lab07`](lab07) | Transformer 직접 구현 (scaled dot-product·multi-head attention, sinusoidal 위치 인코딩, encoder block, ablation) |
 | [`lab08`](lab08) | 실험 관리와 오류 분석 (run record, 다중 시드 one-factor ablation, slice별 오류 분석, 평균·표준편차 집계) |
 | [`lab09`](lab09) | GAN과 DDPM 확산 모델 (8-Gaussian ring, mode coverage·high-quality 비율·샘플링 시간 비교) |
+| [`lab11_1`](lab11_1) | 모델 배포와 추론 (전처리 포함 artifact, 입력 검증, FastAPI 서빙, latency·training/serving skew 측정) |
+| [`lab11_2`](lab11_2) | CI/CD 파이프라인과 분산 실행 (단계별 파이프라인, content hash·manifest artifact, 멀티프로세스 map/reduce, speedup 측정) |
 
 ## 폴더 구조
 
@@ -28,8 +30,8 @@ lab0X/
 └── tests/             # 공개 테스트 (test_public.py)
 ```
 
-- `lab01`~`lab09`에는 추가로 `data/`, `notebooks/`, `check_submission.py`, `report_template.md`, `lab0X_concepts.pdf`가 있습니다. lab04는 `lab04_1`, `lab04_2` 두 과제로 나뉩니다.
-- `submissions/`: lab01~lab09 제출물(리포트, 그림, 결과 파일 등).
+- `lab01`~`lab11`에는 추가로 `data/`, `notebooks/`, `check_submission.py`, `report_template.md`, `lab0X_concepts.pdf`가 있습니다. lab04, lab11은 각각 `_1`, `_2` 두 과제로 나뉩니다. lab10은 없습니다.
+- `submissions/`: lab01~lab11 제출물(리포트, 그림, 결과 파일 등).
 
 ## 실행 환경
 
